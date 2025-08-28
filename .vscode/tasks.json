@@ -1,0 +1,28 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build (MSVC cl)",
+			"type": "shell",
+			"command": "cl",
+			"args": [
+				"/nologo",
+				"/std:c++17",
+				"/EHsc",
+				"src\\main.cpp",
+				"src\\TaskManager.cpp",
+				"src\\Storage.cpp",
+				"src\\Task.cpp",
+				"/Fe:task_manager.exe"
+			],
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"problemMatcher": ["$msCompile"],
+			"options": {
+				"cwd": "${workspaceFolder}"
+			}
+		}
+	]
+}
